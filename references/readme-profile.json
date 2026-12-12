@@ -1,0 +1,119 @@
+{
+  "skill_description": "XXD Panel 405｜Offset Ink Colour Blocks: keeps the photo and rebuilds its subject and objects on pure white as enlarged chamfered polygonal shapes in hard-edge flat colour, paired with broken dry-brush thick ink lines shifted off the fills so white shows through the breaks. Photo hues push toward high-chroma primaries in a high-key vivid tone with one cool complementary accent. Shapes scale diagonally toward the lower right, the largest bleeding off the bottom edge, balanced by a rounded top-left wordmark, right-aligned top-right lines of an inner thought, and tiny English corner accents (any language; simplified Chinese when used). Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-405 or asks for neo-pop colour blocks, offset ink lines or a playful brand graphic from a photo.",
+  "short_description": "错位墨线色块：把照片主体化作切角原色几何色块，配干笔错位粗墨线与俏皮品牌排字",
+  "zh-CN": {
+    "name": "错位墨线色块",
+    "tagline": "把照片主体化作放大的切角原色几何色块，配干笔错位粗墨线与俏皮品牌排字。",
+    "look": "纯白底色上，照片里的主体与物件被提炼成放大的切角多边形大形，以硬边平涂色块叠合干笔断续的粗墨线呈现新波普插画风貌，墨线故意偏离色块一截，在断口处露出白底。色相取自原照片并推向高纯原色，锁定高调鲜亮基调，加入一点冷色互补，形成强对比和明朗、雀跃、天真的观感。形体沿对角线由小到大排开，重心落在右下、最大一块从底边出血，图形占满画面大半、四周留窄边，空白处不添任何装饰。左上角用整组里最大的圆润标识字点出照片里的具体物件或地点、与右下大形对角配重，右上角排几行右对齐小字说一句直白心声而不写感悟，角落点缀像购物袋文字般的英文微字作陪衬；文字不限语种，用中文时一律简体，构成俏皮的当代品牌视觉。",
+    "traits": [
+      "切角多边形色块",
+      "干笔断续错位墨线",
+      "高纯原色与冷色互补",
+      "对角由小到大右下出血",
+      "左上圆润标识字配重",
+      "右上心声与角落英文微字"
+    ],
+    "good": [
+      "外形清楚、色彩明快的日常物件与食物：切开的柑橘或西瓜、彩色特调饮品、鲜艳的运动鞋或自行车",
+      "轮廓鲜活、色块分明的花草、动物或单人肖像：枝头盛开的红花、羽毛鲜亮的小鸟、穿着亮色衣裙的人像",
+      "结构利落、自带鲜明色相的小建筑或自然一角：晴空下的彩色楼角、蓝天前的海滨小屋或热气球"
+    ],
+    "poor": [
+      "依赖暗调光影、雾气柔焦或细腻渐变的照片，这里会推向纯白底上的高纯原色硬边平涂",
+      "主体繁杂拥挤、或需要保留写实质感与细碎纹理的照片，这里只把主体和物件概括为放大的切角大形",
+      "希望线条严丝合缝贴合色块、在留白处加装饰元素，或写抒情哲理感悟的需求"
+    ]
+  },
+  "en": {
+    "name": "Offset Ink Colour Blocks",
+    "tagline": "Turns your subject into chamfered colour blocks with offset dry-brush ink lines and playful brand lettering.",
+    "look": "On a pure white ground, the photo's subject and objects are distilled into enlarged chamfered polygonal shapes in a neo-pop illustration style, pairing hard-edge flat fills with broken dry-brush thick ink lines shifted a step off their colour blocks so white shows through the breaks. Hues are drawn from the photograph and pushed toward high-chroma primaries in a high-key vivid palette with a touch of cool complementary colour and strong contrast, giving a bright, buoyant, naive feel. The shapes run along a diagonal from small to large so visual weight settles at the lower right with the biggest block bleeding off the bottom edge, filling most of the frame within narrow margins while keeping all empty space free of ornaments. A large rounded wordmark in the top-left corner names a concrete object or place from the photo to counterweight the lower-right mass, a few right-aligned lines of small text at top right voice a direct inner thought with no reflective musings, and tiny English words sit in the corners like shopping-bag print; text can be in any language, using simplified characters whenever Chinese appears, for a playful contemporary brand look.",
+    "traits": [
+      "Chamfered polygonal colour blocks",
+      "Broken dry-brush offset ink lines",
+      "High-chroma primaries and cool accent",
+      "Diagonal scale-up with lower-right bleed",
+      "Rounded top-left wordmark counterweight",
+      "Top-right inner thought and corner micro-type"
+    ],
+    "good": [
+      "Everyday objects and food with bold shapes and vivid colour: sliced citrus or watermelon, colourful drinks, bright sneakers or a bicycle",
+      "Flowers, animals or solo portraits with lively outlines and clear colour: red blossoms on a branch, bright-plumed birds, a portrait in vivid clothing",
+      "Clean-angled small buildings or bright outdoor details: a bold facade corner against blue sky, painted beach huts or a hot air balloon"
+    ],
+    "poor": [
+      "Photos that rely on moody low-key lighting, misty tones or delicate gradients, since hues are pushed to hard-edge vivid primaries on pure white",
+      "Crowded scenes or shots where fine realistic textures must stay intact, since the subject and objects are simplified into enlarged chamfered polygons",
+      "Requests for outlines aligned neatly to colour fills, extra ornaments in blank areas, or reflective musings in the text"
+    ]
+  },
+  "ja": {
+    "name": "墨線ずらしの色面",
+    "tagline": "写真の主役を大きく面取りした原色の多角形にまとめ、ずれた太い墨線と遊び心ある文字組みに仕上げます。",
+    "look": "真っ白な地の上に、写真の主役や小物を大きく面取りした多角形の塊へとまとめ、輪郭のはっきりしたベタ塗りの色面と、かすれて途切れる太い墨線を重ねたネオポップ調のイラストに仕上げます。墨線は色面からひと呼吸ずれて引かれ、途切れた隙間から白地がのぞきます。色は元の写真からすくい上げて彩度の高い原色寄りへ振り切り、明るく鮮烈な調子に冷色の補色をひと差し加えて強いコントラストをつくり、朗らかで弾むような無邪気さを引き出します。形は対角線に沿って小から大へ並び、重心を右下に置いて最も大きな塊を下辺から断ち切り、画面の大半を満たしつつ四辺に細い余白を残し、余白には飾りを一切足しません。左上には写真の中の具体的な物や場所の名を丸みのある大きなロゴ風の文字で置いて右下と釣り合わせ、右上には右揃えの小文字を数行並べてしみじみした感想ではなく率直な心の声を添え、隅にはショッピングバッグの印字のような小さな英語を添えます。文字の言語は問わず、中国語を使う場合は簡体字に統一し、茶目っ気のある現代的なブランド表現に整えます。",
+    "traits": [
+      "面取り多角形のベタ塗り色面",
+      "かすれてずれた太い墨線",
+      "高彩度の原色と冷色の補色",
+      "対角線に拡大し右下で断ち切る構図",
+      "左上の丸みあるロゴ風タイトル",
+      "右上の心の声と隅の小さな英語"
+    ],
+    "good": [
+      "形と色がはっきりした身近な物や食べ物：輪切りの柑橘やスイカ、鮮やかなドリンク、カラフルなスニーカーや自転車",
+      "輪郭や配色がいきいきした花・動物・人物：枝に咲く赤い花、色鮮やかな鳥、明るい服のポートレート",
+      "角度のすっきりした建物の一部や屋外の明るい景色：青空に映える建物の一角、色とりどりの海辺の小屋、気球"
+    ],
+    "poor": [
+      "暗い陰影や霧がかった淡い色調、繊細なグラデーションが要となる写真（白地の上で高彩度のベタ塗り原色に振り切られます）",
+      "人や物が密集した場面や、写実的な質感・細部を残したい写真（主役と小物は大きな面取り多角形へ大胆に要約されます）",
+      "線と色面をぴったり合わせたい場合、余白に飾りを足したい場合、あるいはしみじみした感想文を載せたい場合"
+    ]
+  },
+  "ko": {
+    "name": "어긋난 먹선 색면",
+    "tagline": "사진 속 주체를 크게 모따기한 원색 다각형으로 요약하고, 어긋난 굵은 먹선과 경쾌한 브랜드 글자로 꾸밉니다.",
+    "look": "순백의 바탕 위에 사진 속 주체와 사물을 큼직하게 모따기한 다각형 덩어리로 요약하고, 경계가 또렷한 평면 색면 위에 마른 붓으로 끊어 그린 굵은 먹선을 겹쳐 네오팝 일러스트로 풀어냅니다. 먹선은 색면에서 한 뼘 어긋나게 놓이며 끊긴 틈 사이로 흰 바탕이 드러납니다. 색상은 원래 사진에서 끌어와 채도 높은 원색 쪽으로 밀어 올리고, 밝고 선명한 기조에 차가운 보색을 살짝 더해 강한 대비와 명랑하고 들뜬 천진한 인상을 만듭니다. 형태는 대각선을 따라 작은 것에서 큰 것으로 펼쳐져 무게중심이 오른쪽 아래에 쏠리고 가장 큰 덩어리가 아랫변 바깥으로 잘려 나가며, 그림이 화면 대부분을 채우고 네 변에 좁은 여백을 두되 빈 공간에는 어떤 장식도 덧붙이지 않습니다. 왼쪽 위에는 사진 속 구체적인 사물이나 장소를 가리키는 둥글고 가장 큰 로고형 글자를 놓아 오른쪽 아래와 비대칭 균형을 맞추고, 오른쪽 위에는 오른쪽 정렬된 작은 글씨 몇 줄로 감상적인 글귀 대신 솔직한 속마음 한마디를 적으며, 모서리에는 쇼핑백 인쇄 같은 아주 작은 영어를 곁들입니다. 글자 언어에는 제한이 없고 중국어를 쓸 때는 간체자로 통일해 장난기 어린 현대적 브랜드 시각을 이룹니다.",
+    "traits": [
+      "모따기 다각형 평면 색면",
+      "마른 붓으로 끊어 어긋낸 굵은 먹선",
+      "고채도 원색과 차가운 보색 포인트",
+      "대각선 확대와 우측 하단 재단 구도",
+      "좌측 상단 둥근 로고형 타이틀",
+      "우측 상단 속마음과 모서리 작은 영어"
+    ],
+    "good": [
+      "모양이 뚜렷하고 색이 선명한 일상 사물과 음식: 썬 감귤이나 수박, 다채로운 음료, 화사한 운동화나 자전거",
+      "윤곽과 색 대비가 살아 있는 꽃, 동물, 단독 인물: 가지에 핀 붉은 꽃, 깃털 색이 선명한 새, 밝은 옷을 입은 인물 사진",
+      "선이 깔끔하고 색이 또렷한 작은 건축이나 야외 장면: 파란 하늘 아래 건물 모서리, 알록달록한 해변 오두막, 열기구"
+    ],
+    "poor": [
+      "어두운 음영, 안개 낀 저채도 톤, 부드러운 그라데이션이 핵심인 사진(순백 바탕 위 고채도 평면 원색으로 전환됩니다)",
+      "대상이 빽빽하게 겹치거나 사실적인 질감과 잔세부를 그대로 살려야 하는 사진(주체와 사물이 커다란 모따기 다각형으로 단순화됩니다)",
+      "선과 색면을 빈틈없이 맞추고 싶거나, 여백에 장식을 더하거나, 서정적인 감상문을 넣고 싶은 경우"
+    ]
+  },
+  "ar": {
+    "name": "كتل لونية بخطوط حبر مزاحة",
+    "tagline": "يحوّل العنصر في صورتك إلى مضلعات مشطوفة بألوان صريحة مع خطوط حبر جافة مزاحة وكتابة علامة مرحة.",
+    "look": "على أرضية بيضاء ناصعة، يُختزل العنصر الرئيسي والأغراض في الصورة إلى أشكال مضلعة كبيرة مشطوفة الزوايا بأسلوب نيو بوب، تجمع بين تلوين مسطّح حادّ الحواف وخطوط حبر سميكة متقطّعة بفرشاة جافة تنزاح عمداً عن كتل اللون فيظهر البياض من بين فجواتها. تُستمد الدرجات اللونية من الصورة الأصلية وتُدفع نحو ألوان أولية عالية النقاء في طابع ساطع وحيوي، مع لمسة مكمّلة باردة وتباين قوي ينقل إحساساً مشرقاً ومبتهجاً وبريئاً. تتوزّع الأشكال على طول قطر من الأصغر إلى الأكبر ليستقرّ الثقل البصري في أسفل اليمين وتخرج أكبر كتلة خارج الحافة السفلية، بينما يملأ الرسم معظم المساحة ضمن هوامش ضيقة على الجوانب الأربعة من دون إضافة أي زخارف إلى الفراغ. وفي الزاوية العلوية اليسرى تتصدّر علامة نصية مستديرة هي الأكبر في المجموعة لتسمّي شيئاً أو مكاناً محدداً من الصورة وتوازن كتلة أسفل اليمين، وتصطفّ في أعلى اليمين بضعة أسطر صغيرة محاذية لليمين تعبّر عن خاطرة داخلية مباشرة بلا تأملات إنشائية، وترافقها كلمات إنجليزية دقيقة في الزوايا على غرار طباعة حقائب التسوّق؛ ويمكن كتابة النص بأي لغة، مع اعتماد الحروف الصينية المبسّطة عند استخدام الصينية، ليشكّل هوية بصرية معاصرة ومرحة.",
+    "traits": [
+      "كتل لونية مضلعة مشطوفة",
+      "خطوط حبر سميكة متقطّعة ومزاحة",
+      "ألوان أولية عالية النقاء ولمسة باردة",
+      "تدرّج قطري وثقل يخرج من أسفل اليمين",
+      "علامة نصية مستديرة في أعلى اليسار",
+      "خاطرة في أعلى اليمين وكتابة إنجليزية دقيقة"
+    ],
+    "good": [
+      "أغراض يومية وأطعمة واضحة الشكل وزاهية اللون: شرائح حمضيات أو بطيخ، مشروبات ملونة، حذاء رياضي زاهٍ أو دراجة",
+      "زهور أو حيوانات أو صور شخصية بملامح وألوان حيوية: أزهار حمراء على غصن، طيور زاهية الريش، صورة شخص بملابس مشرقة",
+      "مبانٍ صغيرة واضحة الزوايا أو مشاهد خارجية زاهية: زاوية مبنى أمام سماء زرقاء، أكواخ شاطئية ملونة أو منطاد هواء ساخن"
+    ],
+    "poor": [
+      "صور تعتمد على الإضاءة الداكنة أو الأجواء الضبابية أو التدرجات اللونية الناعمة، إذ تُدفع الألوان هنا إلى مساحات مسطّحة ساطعة على أبيض ناصع",
+      "مشاهد مزدحمة أو صور يجب فيها إبقاء الملمس الواقعي والتفاصيل الدقيقة كما هي، لأن العناصر تُختزل إلى مضلعات كبيرة مشطوفة",
+      "طلبات تريد التزام الخطوط بحدود اللون تماماً، أو إضافة زخارف في الفراغات، أو كتابة تأملات وخواطر إنشائية طويلة"
+    ]
+  }
+}
